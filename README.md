@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Phearom%PROEM&fontSize=56&fontColor=000000&desc=Prompt Engineer%201%20%7C%20Software Egineer%202%20%7C%20DevOps%203&descAlignY=72&descSize=20" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Phearom%PROEM&fontSize=56&fontColor=000000&desc=Prompt% Engineer%201%20%7C%20Software%Egineer%202%20%7C%20DevOps%203&descAlignY=72&descSize=20" alt="Header banner" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Phearom-PROEM&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />

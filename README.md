@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Your%20Name&fontSize=56&fontColor=000000&desc=Role%201%20%7C%20Role%202%20%7C%20Role%203&descAlignY=72&descSize=20" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Phearom%PROEM&fontSize=56&fontColor=000000&desc=Prompt Engineer%201%20%7C%20Software Egineer%202%20%7C%20DevOps%203&descAlignY=72&descSize=20" alt="Header banner" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Phearom-PROEM&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://pkhoder.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-00C49A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:p.khoder168@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/proem-phearom-6ba78021b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/phearomApp"><img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <img src="https://img.shields.io/badge/SIEM%20REAP%2C%20CAMBODIA-E34F26?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://camo.githubusercontent.com/6c1e42093aba21a810f7728d10b60823322a5dcfa5dffa2930a61036b3ff7764/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303043464435266865696768743d3235302673656374696f6e3d68656164657226746578743d4d75796c65616e67253230496e67253230f09f87b0f09f87ad26666f6e7453697a653d353026616e696d6174696f6e3d66616465496e26666f6e74416c69676e593d333826646573633d4149253230456e67696e6565722532307c2532305175616e74756d2532304149253230526573656172636865722532307c2532304465764f70732664657363416c69676e593d36302664657363416c69676e3d3530" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00CFD5&height=250&section=header&text=Phearom-PROEM%20%F0%9F%87%B0%F0%9F%87%AD&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20AI%20%26%20Cloud%20%7C%20V%20ITer&descAlignY=60&descAlign=50" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -19,7 +19,6 @@
 I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** from Cambodia. I build practical web, desktop, and mobile applications—with a focus on POS/inventory systems, bilingual (English / Khmer) interfaces, and dual-currency (USD / KHR) payment workflows.
 
 * **Software Engineering** — Full-stack web apps, desktop utilities, and RESTful/database-driven business tools
-* **Finance & Operations** — Background in loan recovery, credit assessment, and installment lending systems
 * **Education & Design** — Online beginner English phonics instructor & graphic design / photo restoration
 
 > "Clean interfaces, reliable systems, built for real-world use."

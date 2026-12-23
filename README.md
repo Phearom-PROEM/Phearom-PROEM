@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Phearom-PROEM&fontSize=52&fontColor=000000&desc=Full%20Stack%20Software%20Engineer%20%7C%20AI%20%26%20Cloud&descAlignY=72&descSize=20" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Your%20Name&fontSize=56&fontColor=000000&desc=Role%201%20%7C%20Role%202%20%7C%20Role%203&descAlignY=72&descSize=20" alt="Header banner" />
 </p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Phearom-PROEM&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>

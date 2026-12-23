@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00CFD5&height=250&section=header&text=Phearom-PROEM%20%F0%9F%87%B0%F0%9F%87%AD&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20AI%20%26%20Cloud%20%7C%20V%20ITer&descAlignY=60&descAlign=50" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=200&section=header&text=Phearom-PROEM&fontSize=52&fontColor=000000&desc=Full%20Stack%20Software%20Engineer%20%7C%20AI%20%26%20Cloud&descAlignY=72&descSize=20" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -18,14 +18,15 @@
 
 I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** from Cambodia. I build practical web, desktop, and mobile applications—with a focus on POS/inventory systems, bilingual (English / Khmer) interfaces, and dual-currency (USD / KHR) payment workflows.
 
-* **Software Engineering** — Full-stack web apps, desktop utilities, and RESTful/database-driven business tools
-* **Education & Design** — Online beginner English phonics instructor & graphic design / photo restoration
+- **Software Engineering** — Full-stack web apps, desktop utilities, and RESTful/database-driven business tools
+- **Education & Design** — Online beginner English phonics instructor & graphic design / photo restoration
 
 > "Clean interfaces, reliable systems, built for real-world use."
 
 ## Tech Stack & Tools
 
 **Frontend & UI**
+
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -41,6 +42,7 @@ I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** f
 </p>
 
 **Backend & Databases**
+
 <p>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
@@ -52,6 +54,7 @@ I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** f
 </p>
 
 **Desktop & Mobile**
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6" />
@@ -59,6 +62,7 @@ I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** f
 </p>
 
 **DevOps & Tools**
+
 <p>
   <img src="https://img.shields.io/badge/Linux%20Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Apache2-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache2" />
@@ -71,27 +75,27 @@ I'm **Proem Phearom**, a **Full Stack Software Engineer** operating **V ITer** f
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
 </p>
 
-* **UI & Localization:** SweetAlert2, Lucide Icons, Font Awesome, Bootstrap Icons, English / Khmer UI (Kantumruy Pro, NiDA Angkor), USD / KHR & KHQR
+- **UI & Localization:** SweetAlert2, Lucide Icons, Font Awesome, Bootstrap Icons, English / Khmer UI (Kantumruy Pro, NiDA Angkor), USD / KHR & KHQR
 
 ## Experience
 
-| Role | Organization | Period |
-| :--- | :--- | :--- |
-| **Founder / Full Stack Software Engineer** | V ITer | Present |
+| Role                                       | Organization | Period  |
+| :----------------------------------------- | :----------- | :------ |
+| **Founder / Full Stack Software Engineer** | V ITer       | Present |
 
 ## Other Skills
 
-* **Finance & Lending:** Installment calculations (Annuity, Hire Purchase, Line of Credit), credit analysis, debt recovery, and contract management
-* **Creative & Media:** Adobe Photoshop, custom Photoshop scripting, photo restoration, branding, banners, and promotional design
-* **Content & Digital:** YouTube channel management, monetization setup, and bilingual educational material design
+- **Finance & Lending:** Installment calculations (Annuity, Hire Purchase, Line of Credit), credit analysis, debt recovery, and contract management
+- **Creative & Media:** Adobe Photoshop, custom Photoshop scripting, photo restoration, branding, banners, and promotional design
+- **Content & Digital:** YouTube channel management, monetization setup, and bilingual educational material design
 
 ## Featured Projects
 
-| Project | Tech Stack | Status |
-| :--- | :--- | :--- |
-| POS, Inventory & Reporting System | Laravel, Blade, Tailwind CSS, Alpine.js | Active |
-| Retail POS & Installment Contracts | Next.js, Drizzle ORM, Material UI | Completed |
-| Library Management System (EN / KH) | Nuxt 3, Nuxt UI, Drizzle ORM, MySQL | Completed |
-| PR Removal Tools Pro | Python, PyQt6, PyInstaller, Inno Setup | Completed |
-| School Management & ID Card System | Google Apps Script, Google Sheets | Completed |
-| Event Check-In & QR Scanner PWA | HTML5, Tailwind CSS, jQuery, html5-qrcode | Completed |
+| Project                             | Tech Stack                                | Status    |
+| :---------------------------------- | :---------------------------------------- | :-------- |
+| POS, Inventory & Reporting System   | Laravel, Blade, Tailwind CSS, Alpine.js   | Active    |
+| Retail POS & Installment Contracts  | Next.js, Drizzle ORM, Material UI         | Completed |
+| Library Management System (EN / KH) | Nuxt 3, Nuxt UI, Drizzle ORM, MySQL       | Completed |
+| PR Removal Tools Pro                | Python, PyQt6, PyInstaller, Inno Setup    | Completed |
+| School Management & ID Card System  | Google Apps Script, Google Sheets         | Completed |
+| Event Check-In & QR Scanner PWA     | HTML5, Tailwind CSS, jQuery, html5-qrcode | Completed |
